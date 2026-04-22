@@ -19,7 +19,7 @@ jobs:
           username: ${{ secrets.FTP_USER }}
           password: ${{ secrets.FTP_PASS }}
           local-dir: ./
-          server-dir: /public_html/audifort/
+          server-dir: /audifort-review/
           exclude: |
             **/.git*
             **/.git*/**
